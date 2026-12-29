@@ -1,0 +1,311 @@
+<resources>
+    <string name="app_name">Selah</string>
+
+    <!-- Library -->
+    <string name="search_placeholder">Search titles or lyrics</string>
+    <string name="cd_search">Search lyrics</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_theme_settings">Appearance and backup</string>
+    <string name="cd_switch_to_grid">Switch to grid view</string>
+    <string name="cd_switch_to_list">Switch to list view</string>
+    <string name="cd_add_song">Add song</string>
+    <string name="action_add_song">Add Song</string>
+    <string name="cd_pin_song">Pin song to home widget</string>
+    <string name="cd_unpin_song">Unpin song from home widget</string>
+    <string name="badge_pinned">Pinned</string>
+    <string name="empty_library_title">A quiet space for your songs</string>
+    <string name="empty_library_subtitle">Add Christian hymns and worship lyrics to keep them close and readable offline anytime.</string>
+    <string name="empty_library_illustration_desc">Minimalist open songbook with an olive branch and gentle musical notes</string>
+    <string name="empty_search_title">No matching lyrics</string>
+    <string name="empty_search_subtitle">Try a different word or phrase from the title or lyrics.</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="songs_count_one">%1$d song</string>
+    <string name="songs_count_many">%1$d songs</string>
+    <string name="offline_ready_label">Offline</string>
+    <string name="sort_recent">Recent</string>
+    <string name="sort_oldest">Oldest</string>
+    <string name="sort_alpha">A–Z</string>
+    <string name="sort_alpha_desc">Z–A</string>
+    <string name="sort_telugu_first">Telugu first</string>
+    <string name="sort_telugu_first_short">Telugu</string>
+    <string name="sort_telugu_first_desc">Telugu (అ–హ), then English</string>
+    <string name="sort_english_first">English first</string>
+    <string name="sort_english_first_short">English</string>
+    <string name="sort_english_first_desc">English (A–Z), then Telugu</string>
+    <string name="sort_phonetic_az">Phonetic A–Z</string>
+    <string name="sort_phonetic_az_short">Phonetic</string>
+    <string name="sort_phonetic_az_desc">Mix Telugu &amp; English A–Z</string>
+    <string name="sort_section_pinned">Pinned</string>
+    <string name="sort_section_telugu">Telugu</string>
+    <string name="sort_section_english">English</string>
+    <string name="cd_toggle_sort">Change sort order</string>
+    <string name="menu_select_songs">Select</string>
+    <string name="selection_count">%1$d selected</string>
+    <string name="cd_close_selection">Exit selection</string>
+    <string name="cd_select_all">Select all songs</string>
+    <string name="cd_pin_selected">Pin or unpin selected</string>
+    <string name="cd_export_selected">Export selected songs</string>
+    <string name="cd_delete_selected">Delete selected songs</string>
+    <string name="delete_selected_title">Delete %1$d songs?</string>
+    <string name="delete_selected_message">These songs will be removed from this device.</string>
+    <string name="snackbar_songs_deleted_many">Deleted %1$d songs</string>
+    <string name="snackbar_pinned_many">Pinned %1$d songs</string>
+    <string name="snackbar_unpinned_many">Unpinned %1$d songs</string>
+
+    <!-- Theme & Backup dialog -->
+    <string name="theme_dialog_title">Appearance</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_system_desc">Matches your device setting</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_light_desc">Warm, airy paper tones</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_dark_desc">Gentle on the eyes in dim rooms</string>
+    <string name="theme_amoled">Pure black (AMOLED)</string>
+    <string name="theme_amoled_desc">True black surfaces in dark mode</string>
+    <string name="backup_section_title">Offline backup</string>
+    <string name="backup_section_subtitle">Your songs and settings are kept automatically when you update. Export a file for an extra copy.</string>
+    <string name="backup_export">Export</string>
+    <string name="backup_import">Import</string>
+    <string name="backup_default_filename">selah-lyrics-backup.json</string>
+    <string name="snackbar_backup_exported_one">Exported %1$d song</string>
+    <string name="snackbar_backup_exported_many">Exported %1$d songs</string>
+    <string name="snackbar_backup_imported_none">No new songs found in backup</string>
+    <string name="snackbar_backup_imported_one">Imported %1$d song</string>
+    <string name="snackbar_backup_imported_many">Imported %1$d songs</string>
+    <string name="snackbar_backup_error">Could not read or save backup file</string>
+    <string name="action_done">Done</string>
+
+    <!-- Editor -->
+    <string name="editor_new_title">New Song</string>
+    <string name="editor_edit_title">Edit Song</string>
+    <string name="editor_title_label">Title</string>
+    <string name="editor_title_placeholder">Song title</string>
+    <string name="editor_lyrics_label">Lyrics</string>
+    <string name="editor_lyrics_placeholder">Write or paste the lyrics here…</string>
+    <string name="editor_error_title_required">Please enter a title</string>
+    <string name="editor_error_lyrics_required">Please enter the lyrics</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_keep_editing">Keep editing</string>
+    <string name="discard_dialog_title">Discard changes?</string>
+    <string name="discard_dialog_message">Your unsaved lyrics will be lost.</string>
+    <string name="cd_back">Navigate back</string>
+
+    <!-- Reader & Quick Actions -->
+    <string name="cd_edit_song">Edit song</string>
+    <string name="cd_delete_song">Delete song</string>
+    <string name="cd_text_size">Adjust reading style</string>
+    <string name="cd_keep_screen_on">Keep screen awake</string>
+    <string name="cd_reader_menu">More options</string>
+    <string name="menu_pin_song">Pin to widget</string>
+    <string name="menu_unpin_song">Unpin from widget</string>
+    <string name="menu_keep_awake">Keep screen awake</string>
+    <string name="menu_keep_awake_on">Screen awake: On</string>
+    <string name="menu_auto_scroll">Auto-scroll</string>
+    <string name="menu_auto_scroll_stop">Stop auto-scroll</string>
+    <string name="menu_text_size">Reading style</string>
+    <string name="menu_share">Share lyrics</string>
+    <string name="menu_copy">Copy lyrics</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_edit_phonetic">Edit phonetic</string>
+    <string name="menu_delete">Delete</string>
+    <string name="reader_tab_telugu">Telugu</string>
+    <string name="reader_tab_original">Original</string>
+    <string name="reader_tab_phonetic">Phonetic</string>
+    <string name="reader_tab_bilingual">Line-by-line bilingual</string>
+    <string name="reader_phonetic_auto_note">Auto-generated from Telugu</string>
+    <string name="reader_phonetic_custom_note">Custom phonetic version</string>
+    <string name="reader_phonetic_empty_title">No phonetic version yet</string>
+    <string name="reader_phonetic_empty_subtitle">Add Telugu phonetic English lyrics to switch between both versions and search both anytime.</string>
+    <string name="reader_action_add_phonetic">Add phonetic lyrics</string>
+    <string name="phonetic_dialog_title">Phonetic English lyrics</string>
+    <string name="phonetic_dialog_placeholder">Write or paste phonetic English lyrics…</string>
+    <string name="phonetic_dialog_reset_auto">Reset to auto</string>
+    <string name="snackbar_phonetic_saved">Phonetic lyrics saved</string>
+    <string name="snackbar_phonetic_reset">Reset to auto phonetic</string>
+    <string name="share_chooser_title">Share song lyrics</string>
+    <string name="snackbar_copied">Lyrics copied</string>
+    <string name="auto_scroll_label">Auto-scroll</string>
+    <string name="cd_auto_scroll_pause">Pause auto-scroll</string>
+    <string name="cd_auto_scroll_play">Resume auto-scroll</string>
+    <string name="cd_auto_scroll_slower">Slower scroll</string>
+    <string name="cd_auto_scroll_faster">Faster scroll</string>
+    <string name="cd_auto_scroll_close">Close auto-scroll</string>
+    <string name="reader_not_found_title">Song not found</string>
+    <string name="reader_not_found_subtitle">This song may have been deleted.</string>
+    <string name="action_back_to_library">Back to library</string>
+    <string name="delete_dialog_title">Delete this song?</string>
+    <string name="delete_dialog_message">“%1$s” will be removed from this device.</string>
+    <string name="action_delete">Delete</string>
+    <string name="text_size_title">Reading style</string>
+    <string name="text_size_sample">Peace be still, let songs arise.\nGrace and mercy fill the room.</string>
+    <string name="text_size_decrease">Decrease text size</string>
+    <string name="text_size_increase">Increase text size</string>
+    <string name="text_size_reset">Reset</string>
+    <string name="text_size_value_sp">%1$d sp</string>
+    <string name="text_alignment_label">Alignment</string>
+    <string name="text_align_left">Left</string>
+    <string name="text_align_center">Center</string>
+    <string name="text_spacing_label">Line spacing</string>
+    <string name="spacing_compact">Compact</string>
+    <string name="spacing_normal">Normal</string>
+    <string name="spacing_airy">Airy</string>
+    <string name="screen_awake_on">Screen will stay awake</string>
+    <string name="screen_awake_off">Screen timeout restored</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_song_saved">Song saved</string>
+    <string name="snackbar_song_updated">Song updated</string>
+    <string name="snackbar_song_deleted">Deleted “%1$s”</string>
+    <string name="snackbar_undo">Undo</string>
+    <string name="snackbar_pinned">Pinned to home widget</string>
+    <string name="snackbar_unpinned">Removed from home widget</string>
+
+    <!-- Widgets -->
+    <string name="widget_quick_search_label">Selah Quick Search &amp; Add</string>
+    <string name="widget_quick_search_description">Jump straight into searching lyrics or adding a new song.</string>
+    <string name="widget_quick_search_hint">Search lyrics…</string>
+    <string name="widget_pinned_label">Selah Pinned Songs</string>
+    <string name="widget_pinned_description">Quick access list of your pinned Christian songs.</string>
+    <string name="widget_pinned_header">Pinned Songs</string>
+    <string name="widget_pinned_empty">Pin songs in Selah for quick access here</string>
+    <string name="widget_add_desc">Add a new song</string>
+    <string name="widget_icon_desc">Open Selah</string>
+
+    <!-- Web Search & Copy-to-Save -->
+    <string name="web_search_card_title">Search on web</string>
+    <string name="web_search_card_subtitle">Look up “%1$s song lyrics” in the in-app browser</string>
+    <string name="web_search_hint">Select &amp; copy lyrics on the page to auto-save them</string>
+    <string name="web_search_cd_close">Close browser</string>
+    <string name="web_search_cd_back">Previous page</string>
+    <string name="web_search_cd_forward">Next page</string>
+    <string name="web_search_cd_reload">Reload page</string>
+    <string name="web_search_cd_open_icon">Open web search</string>
+    <string name="web_search_saved_title">Saved “%1$s”</string>
+    <string name="web_search_saved_subtitle">Tap to rename • Saved offline</string>
+    <string name="web_search_rename_title">Rename song</string>
+    <string name="web_search_rename_placeholder">Song title</string>
+    <string name="web_search_action_view">View</string>
+    <string name="web_search_untitled">Untitled Song</string>
+    <string name="web_search_error_title">Browser reloaded unexpectedly</string>
+    <string name="web_search_error_subtitle">The built-in page renderer stopped. You can reload here or open the search in your browser.</string>
+    <string name="web_search_action_retry">Reload</string>
+    <string name="web_search_action_open_external">Open in browser</string>
+
+    <!-- Voice search -->
+    <string name="cd_voice_search">Voice search</string>
+    <string name="voice_search_prompt">Speak a song title or lyric</string>
+    <string name="voice_search_unavailable">Voice search is not available on this device</string>
+
+    <!-- Duplicate finder -->
+    <string name="duplicates_menu_title">Find duplicate songs</string>
+    <string name="duplicates_menu_none">No duplicates found</string>
+    <string name="duplicates_menu_count_one">%1$d duplicate group found</string>
+    <string name="duplicates_menu_count_many">%1$d duplicate groups found</string>
+    <string name="duplicates_sheet_title">Duplicate songs</string>
+    <string name="duplicates_empty_title">All clean</string>
+    <string name="duplicates_empty_subtitle">No exact or near-identical songs found in your library.</string>
+    <string name="duplicates_reason_exact">Exact match</string>
+    <string name="duplicates_reason_similar">Very similar</string>
+    <string name="duplicates_badge_keep">Keep</string>
+    <string name="duplicates_action_remove">Remove</string>
+    <string name="duplicates_action_clean_all">Remove %1$d extras</string>
+
+    <!-- Setlists -->
+    <string name="cd_open_setlists">Worship setlists</string>
+    <string name="cd_add_to_setlist">Add to setlist</string>
+    <string name="menu_add_to_setlist">Add to setlist</string>
+    <string name="setlists_title">Setlists</string>
+    <string name="setlists_new">New setlist</string>
+    <string name="setlists_name_placeholder">Setlist name (e.g., Sunday Service)</string>
+    <string name="setlists_create">Create</string>
+    <string name="setlists_rename">Rename</string>
+    <string name="setlists_delete">Delete setlist</string>
+    <string name="setlists_empty_title">No setlists yet</string>
+    <string name="setlists_empty_subtitle">Group songs in order for Sunday worship, prayer, or youth nights.</string>
+    <string name="setlists_songs_count_zero">No songs yet</string>
+    <string name="setlists_songs_count_one">%1$d song</string>
+    <string name="setlists_songs_count_many">%1$d songs</string>
+    <string name="setlists_open_in_reader">Open setlist</string>
+    <string name="setlists_no_songs_hint">Add songs from the library selection bar or reader menu.</string>
+    <string name="setlists_add_title">Add to setlist</string>
+    <string name="setlists_added_toast">Added to “%1$s”</string>
+    <string name="cd_move_song_up">Move song up</string>
+    <string name="cd_move_song_down">Move song down</string>
+    <string name="cd_remove_from_setlist">Remove from setlist</string>
+    <string name="reader_setlist_badge">%1$s • %2$d/%3$d</string>
+
+    <!-- Reader Stage Mode, Find in Song & Pull-to-Awake -->
+    <string name="menu_stage_mode">Stage mode</string>
+    <string name="cd_exit_stage_mode">Exit stage mode</string>
+    <string name="stage_mode_hint">Tap screen to show exit button</string>
+    <string name="menu_find_in_song">Find in song</string>
+    <string name="find_in_song_placeholder">Find word in lyrics…</string>
+    <string name="find_in_song_count">%1$d/%2$d</string>
+    <string name="find_in_song_none">0</string>
+    <string name="cd_find_prev">Previous match</string>
+    <string name="cd_find_next">Next match</string>
+    <string name="cd_find_close">Close find</string>
+    <string name="pull_awake_on_hint">Release for Keep Awake</string>
+    <string name="pull_awake_off_hint">Release to turn off</string>
+    <string name="pull_awake_drag_on">Pull for Keep Awake</string>
+    <string name="pull_awake_drag_off">Pull to turn off Awake</string>
+    <string name="cd_keep_awake_status_on">Keep screen awake is on</string>
+    <string name="cd_keep_awake_status_off">Keep screen awake is off</string>
+    <string name="snackbar_phonetic_learned">Saved &amp; learned %1$d word(s)</string>
+
+    <!-- Backup v2 & Improvements -->
+    <string name="backup_section_subtitle_v2">Saves songs, setlists, and learned words offline as JSON</string>
+    <string name="snackbar_backup_imported_full">Imported %1$d song(s), %2$d setlist(s), %3$d word(s)</string>
+    <string name="cd_voice_lang_toggle">Toggle voice search language</string>
+    <string name="voice_lang_en">EN</string>
+    <string name="voice_lang_te">తె</string>
+    <string name="voice_lang_switched_te">Voice search set to Telugu</string>
+    <string name="voice_lang_switched_en">Voice search set to English</string>
+
+    <!-- Duplicate preview & ignore -->
+    <string name="duplicates_action_compare">Compare</string>
+    <string name="duplicates_action_ignore">Not duplicate</string>
+    <string name="duplicates_compare_title">Compare lyrics</string>
+    <string name="duplicates_reset_ignored">Reset ignored</string>
+    <string name="duplicates_ignored_toast">Marked as not a duplicate</string>
+    <string name="duplicates_ignored_reset_toast">Ignored pairs restored</string>
+
+    <!-- Setlists delete confirm & in-sheet add -->
+    <string name="setlists_delete_confirm_title">Delete setlist?</string>
+    <string name="setlists_delete_confirm_message">“%1$s” will be removed. Your songs stay safe in the library.</string>
+    <string name="setlists_deleted_snackbar">Deleted setlist “%1$s”</string>
+    <string name="setlists_action_add_songs">Add songs</string>
+    <string name="setlists_picker_title">Add songs to setlist</string>
+    <string name="setlists_picker_search">Filter songs…</string>
+    <string name="setlists_picker_done">Add (%1$d)</string>
+    <string name="setlists_picker_all_added">All library songs are already in this setlist.</string>
+
+    <!-- Learned phonetic dictionary -->
+    <string name="phonetic_dict_menu_title">Learned phonetic words</string>
+    <string name="phonetic_dict_menu_empty">No custom words yet</string>
+    <string name="phonetic_dict_menu_count_one">%1$d custom word saved</string>
+    <string name="phonetic_dict_menu_count_many">%1$d custom words saved</string>
+    <string name="phonetic_dict_title">Learned words</string>
+    <string name="phonetic_dict_search">Filter words…</string>
+    <string name="phonetic_dict_empty_title">No learned words yet</string>
+    <string name="phonetic_dict_empty_subtitle">Words you adjust when editing phonetic lyrics appear here automatically.</string>
+    <string name="phonetic_dict_add">Add word</string>
+    <string name="phonetic_dict_edit_title">Edit word mapping</string>
+    <string name="phonetic_dict_add_title">Add word mapping</string>
+    <string name="phonetic_dict_telugu_label">Telugu word</string>
+    <string name="phonetic_dict_english_label">Phonetic English</string>
+    <string name="phonetic_dict_clear_all">Clear all</string>
+    <string name="phonetic_dict_clear_confirm_title">Clear learned words?</string>
+    <string name="phonetic_dict_clear_confirm_message">All custom Telugu-to-English word overrides will reset to default.</string>
+    <string name="cd_edit_word">Edit word</string>
+    <string name="cd_delete_word">Delete word</string>
+
+    <!-- Cross-script find hint -->
+    <string name="find_other_script_hint_one">%1$d match in %2$s — tap to view</string>
+    <string name="find_other_script_hint_many">%1$d matches in %2$s — tap to view</string>
+    <string name="script_name_telugu">Telugu</string>
+    <string name="script_name_original">Original</string>
+    <string name="script_name_phonetic">English</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Selah",
+  "description": "A minimal, offline-only Christian song lyrics app with Material You design, dark mode, search, and home screen widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
